@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | XYZ Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body class="account-page">
+    <div class="auth-shell">
+        <a class="auth-back-link" href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to store</a>
+
+        <section class="auth-stage">
+
+            <div class="auth-spotlight">
+                <span class="auth-eyebrow">XYZ Store Account</span>
+                <h1>Welcome to XYZ Store</h1>
+                <p class="auth-copy">Login to your account or create a new one to enjoy a faster, more personalized shopping experience.</p>
+                <div class="auth-feature-list">
+                    <div class="auth-feature-item">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>Track your orders easily</span>
+                    </div>
+                    <div class="auth-feature-item">
+                        <i class="fa-solid fa-tag"></i>
+                        <span>Get exclusive sale offers</span>
+                    </div>
+                    <div class="auth-feature-item">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <span>Save your delivery address</span>
+                    </div>
+                    <div class="auth-feature-item">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Save your favourite products</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auth-card-wrap">
+                <div class="auth-card" id="authCard">
+                    <div class="auth-tabs" role="tablist" aria-label="Account forms">
+                        <button class="auth-tab is-active" type="button" data-auth-view="login" aria-selected="true">Login</button>
+                        <button class="auth-tab" type="button" data-auth-view="register" aria-selected="false">Register</button>
+                    </div>
+
+                    <div class="auth-status" id="account-status" aria-live="polite"></div>
+
+                    <form class="auth-form" id="loginForm" novalidate>
+                        <span class="auth-form-tag">Welcome back</span>
+                        <h2>Sign in to your account</h2>
+                        <p class="auth-form-copy">Enter your registered email and password to continue.</p>
+
+                        <div class="input-box">
+                            <input id="loginEmail" type="email" placeholder="Email address" autocomplete="email" required>
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div class="input-box">
+                            <input id="loginPass" type="password" placeholder="Password" autocomplete="current-password" required>
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+
+                        <div class="auth-inline-row">
+                            <span>Fast and secure access</span>
+                            <button class="text-switch" type="button" data-switch-auth="register">New user?</button>
+                        </div>
+
+                        <button type="submit" class="btn" id="login-submit-btn">Login</button>
+                    </form>
+
+                    <form class="auth-form" id="registerForm" novalidate hidden>
+                        <span class="auth-form-tag">Create profile</span>
+                        <h2>Register </h2>
+                        <p class="auth-form-copy">Create your account and start shopping.</p>
+
+                        <div class="input-box">
+                            <input id="regName" type="text" placeholder="Full name" autocomplete="name" required>
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div class="input-box">
+                            <input id="regEmail" type="email" placeholder="Email address" autocomplete="email" required>
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div class="input-box">
+                            <input id="regPass" type="password" placeholder="Create password" autocomplete="new-password" required>
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+
+                        <div class="auth-inline-row">
+                            <span>Already registered?</span>
+                            <button class="text-switch" type="button" data-switch-auth="login">Login here</button>
+                        </div>
+
+                        <button type="submit" class="btn" id="register-submit-btn">Create Account</button>
+                    </form>
+                </div>
+
+                <section class="profile-card" id="profile">
+                    <span class="auth-eyebrow">My Account</span>
+                    <h2 id="userName">Hello</h2>
+                    <p id="userEmail" class="profile-email"></p>
+                    <p class="profile-copy">You are now logged in. You can easily access your cart and address details.</p>
+                    <div class="profile-actions">
+                        <a class="profile-link" href="cart.html">Open Cart</a>
+                        <button class="btn" type="button" id="logout-btn">Logout</button>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

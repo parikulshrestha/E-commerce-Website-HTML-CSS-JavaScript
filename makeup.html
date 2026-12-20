@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📱 Mobile Phones</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Minimal styling in case your style.css misses anything */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        .product {
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .product:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+        }
+
+        /* ✅ ONLY FIXED PART */
+        .product img {
+            width: 100%;
+            height: 150px;        /* fixed height */
+            object-fit: contain;  /* image properly fit inside */
+            border-radius: 5px;
+        }
+
+        .back-home {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .back-home a {
+            text-decoration: none;
+            color: #fff;
+            background-color: #007bff;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        .back-home a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<h1>📱 Mobile Phones</h1>
+<div class="catalog-search-bar">
+    <div class="search-box">
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <input type="text" id="catalogSearchInput" placeholder="Search products...">
+        <button class="search-btn" type="button" id="catalogSearchBtn">Search</button>
+    </div>
+    <p class="catalog-search-feedback" id="catalog-search-feedback"></p>
+</div>
+
+<section class="products">
+
+    <div class="product">
+        <img src="images/iphone16.jpg" alt="iPhone 16" class="product-image-phone">
+        <h3>iPhone 16</h3>
+        <p>₹80,000</p>
+    </div>
+
+    <div class="product">
+        <img src="images/samsungs24.jpg" alt="Samsung S24" class="product-image-phone">
+        <h3>Samsung S24</h3>
+        <p>₹70,000</p>
+    </div>
+
+    <div class="product">
+        <img src="images/oneplus12.jpg" alt="OnePlus 12" class="product-image-phone">
+        <h3>OnePlus 12</h3>
+        <p>₹60,000</p>
+    </div>
+
+    <div class="product">
+        <img src="images/googlepixel8.jpg" alt="Google Pixel 8" class="product-image-phone">
+        <h3>Google Pixel 8</h3>
+        <p>₹55,000</p>
+    </div>
+
+    <div class="product">
+        <img src="images/xiaomi-14.jpg" alt="Xiaomi 14" class="product-image-phone">
+        <h3>Xiaomi 14</h3>
+        <p>₹45,000</p>
+    </div>
+
+</section>
+
+<div class="back-home">
+    <a href="index.html">← Back to Home</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

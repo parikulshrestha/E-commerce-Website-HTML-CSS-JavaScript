@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoes</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .products {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .product {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .product img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1 style="text-align:center;">Shoes</h1>
+<div class="catalog-search-bar">
+    <div class="search-box">
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <input type="text" id="catalogSearchInput" placeholder="Search products...">
+        <button class="search-btn" type="button" id="catalogSearchBtn">Search</button>
+    </div>
+    <p class="catalog-search-feedback" id="catalog-search-feedback"></p>
+</div>
+
+<section class="products">
+    <div class="product"><img src="images/nikeair.jpg" alt="Nike Air" class="product-image-contain"><h3>Nike Air</h3><p>Rs 5,000</p></div>
+    <div class="product"><img src="images/AdidasUltraboost.jpg" alt="Adidas Ultraboost" class="product-image-contain"><h3>Adidas Ultraboost</h3><p>Rs 6,000</p></div>
+    <div class="product"><img src="images/PumaIgnite.jpg" alt="Puma Ignite" class="product-image-contain"><h3>Puma Ignite</h3><p>Rs 4,000</p></div>
+    <div class="product"><img src="images/ReebokClassic.jpg" alt="Reebok Classic" class="product-image-contain"><h3>Reebok Classic</h3><p>Rs 3,500</p></div>
+    <div class="product"><img src="images/SkechersFlex.jpg" alt="Skechers Flex" class="product-image-contain"><h3>Skechers Flex</h3><p>Rs 3,000</p></div>
+</section>
+
+<div class="back-home" style="text-align:center; margin:30px 0;">
+    <a href="index.html">Back to Home</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

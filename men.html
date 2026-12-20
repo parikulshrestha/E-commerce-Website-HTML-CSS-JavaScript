@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .products {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .product {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .product img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1 style="text-align:center;">Men</h1>
+<div class="catalog-search-bar">
+    <div class="search-box">
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <input type="text" id="catalogSearchInput" placeholder="Search products...">
+        <button class="search-btn" type="button" id="catalogSearchBtn">Search</button>
+    </div>
+    <p class="catalog-search-feedback" id="catalog-search-feedback"></p>
+</div>
+
+<section class="products">
+    <div class="product"><img src="images/t-shirt.jpg" alt="T-Shirt" class="product-image-contain"><h3>T-Shirt</h3><p>Rs 800</p></div>
+    <div class="product"><img src="images/jeans.jpg" alt="Jeans" class="product-image-contain"><h3>Jeans</h3><p>Rs 1,500</p></div>
+    <div class="product"><img src="images/shirt.jpg" alt="Shirt" class="product-image-contain"><h3>Shirt</h3><p>Rs 1,200</p></div>
+    <div class="product"><img src="images/jacket.jpg" alt="Jacket" class="product-image-contain"><h3>Jacket</h3><p>Rs 2,500</p></div>
+    <div class="product"><img src="images/shoes.jpg" alt="Shoes" class="product-image-contain"><h3>Shoes</h3><p>Rs 3,000</p></div>
+    <div class="product"><img src="images/watch.jpg" alt="Watch" class="product-image-contain"><h3>Watch</h3><p>Rs 5,000</p></div>
+    <div class="product"><img src="images/belt.jpg" alt="Belt" class="product-image-contain"><h3>Belt</h3><p>Rs 700</p></div>
+    <div class="product"><img src="images/sunglasses.jpg" alt="Sunglasses" class="product-image-contain"><h3>Sunglasses</h3><p>Rs 1,800</p></div>
+    <div class="product"><img src="images/wallet.jpg" alt="Wallet" class="product-image-contain"><h3>Wallet</h3><p>Rs 900</p></div>
+    <div class="product"><img src="images/cap.jpg" alt="Cap" class="product-image-contain"><h3>Cap</h3><p>Rs 500</p></div>
+</section>
+
+<div class="back-home" style="text-align:center; margin:30px 0;">
+    <a href="index.html">Back to Home</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

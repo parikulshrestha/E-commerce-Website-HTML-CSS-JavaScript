@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | xyz store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="cart-page">
+<nav class="navbar">
+  <div class="logo">
+    <h2>xyz store</h2>
+  </div>
+
+  <div class="nav-links">
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="account.html">ACCOUNT</a></li>
+      <li><a href="address.html">ADDRESS</a></li>
+      <li><a href="cart.html">CART</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="cart-shell">
+    <section class="cart-header">
+        <p class="cart-tag">Your Cart</p>
+        <h1>Shopping bill and order summary</h1>
+        <p>Products added from the website will appear here automatically.</p>
+    </section>
+
+    <section class="cart-layout">
+        <div class="cart-items-panel">
+            <div class="cart-panel-head">
+                <h2>Added Products</h2>
+                <button type="button" class="cart-clear-btn" id="clear-cart-btn">Clear Cart</button>
+            </div>
+            <div id="cart-items" class="cart-items-list"></div>
+        </div>
+
+        <aside class="cart-summary-panel">
+            <h2>Bill Summary</h2>
+            <div class="summary-row">
+                <span>Items</span>
+                <strong id="summary-items">0</strong>
+            </div>
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong id="summary-subtotal">Rs 0</strong>
+            </div>
+            <div class="summary-row">
+                <span>Delivery</span>
+                <strong id="summary-delivery">Rs 99</strong>
+            </div>
+            <div class="summary-row total">
+                <span>Total</span>
+                <strong id="summary-total">Rs 0</strong>
+            </div>
+
+            <button type="button" class="cart-main-btn" id="confirm-order-btn">Confirm Order</button>
+            <button type="button" class="cart-secondary-btn" id="order-confirmed-btn">Order Confirmed</button>
+            <p id="cart-status" class="cart-status-text"></p>
+        </aside>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
