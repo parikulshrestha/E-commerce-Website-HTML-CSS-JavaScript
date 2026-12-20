@@ -1,6 +1,9 @@
 # E-commerce Website
 A simple e-commerce website built using HTML, CSS and JavaScript.
 
+### Live Demo
+[Visit Website](https://e-commerce-website-html-css-javascript.onrender.com)
+
 ### Features
 - Home page with product listings
 - Add to Cart functionality
