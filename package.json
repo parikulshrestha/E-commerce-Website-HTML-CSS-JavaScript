@@ -1,0 +1,7 @@
+{
+  "name": "xyz-store-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive multi-page shop with a small Node.js order API",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" }
+}
