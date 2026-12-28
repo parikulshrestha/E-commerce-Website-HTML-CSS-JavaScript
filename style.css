@@ -1464,3 +1464,8 @@ body { color: var(--atelier-ink); background: var(--atelier-paper); font-family:
   .edit-carousel-previous { left: 5px; }
   .edit-carousel-next { right: 5px; }
 }
+
+.edit-card-art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.edit-card-party .edit-card-art img { object-position: center top; }
+
+.header-camera { transform: translateY(-2px); }
