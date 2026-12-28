@@ -1322,7 +1322,10 @@ body { color: var(--atelier-ink); background: var(--atelier-paper); font-family:
 .header-search-submit:hover { background: var(--atelier-accent); }
 .luxury-nav-actions { display: flex; justify-content: flex-end; align-items: center; gap: 9px; }
 .luxury-nav-actions a { text-decoration: none; }
-.wishlist-icon { appearance: none; }
+.wishlist-icon {
+  appearance: none;
+  transform: translateY(-3px);
+}
 .wishlist-icon[aria-pressed="true"] svg { fill: #000; stroke: #000; }
 .visually-hidden-file { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .bag-mark { color: var(--atelier-accent); }
