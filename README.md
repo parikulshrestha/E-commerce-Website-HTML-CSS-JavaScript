@@ -21,3 +21,4 @@ Open `http://localhost:3000`. The server uses Node.js built-in modules, so no pa
 The homepage carousel sits in the hero's right image panel and uses one fixed-size frame for all three supplied banners. It has next/previous controls, dots, and pauses while hovered or focused.
 
 This is a learning/demo backend. It stores orders locally and does not include payment processing, sign-in security, or a hosted database.
+This is a demo project of ecom website.
